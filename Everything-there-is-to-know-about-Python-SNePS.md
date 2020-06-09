@@ -19,11 +19,11 @@ A relation is a six-tuple, consisting of:
 
 ## Section 3: Syntactic Types
 
-![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/Syntactic.svg)
+![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
 
 ## Section 4: Semantic Types
 
-
+![Semantic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/semantic.svg)
 
 ## Section 5: Paths
 
