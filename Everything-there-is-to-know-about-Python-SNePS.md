@@ -15,6 +15,7 @@ A relation is a six-tuple, consisting of:
 3. Adjust (expand, reduce, or none)
 4. Limit
 5. Path
+6. Docstring
 
 ## Section 3: Syntactic Types
 
