@@ -1,4 +1,3 @@
-# Everything there is to know about Python SNePS
 ## Section I: Nodes
 
 A node is a four-tuple, consisting of:
