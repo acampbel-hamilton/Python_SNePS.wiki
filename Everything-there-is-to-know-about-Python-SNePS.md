@@ -1,4 +1,13 @@
-## Section I: Nodes
+## Section 0: Preliminary Reading
+“A Logic of Arbitrary and Indefinite Objects” by Stuart Shapiro (https://www.aaai.org/Papers/KR/2004/KR04-059.pdf)
+This will outline the logic of SNePS. While we have transformed the grammar to be more like Python, the general concepts are necessary to understand.
+“An Introduction to SNePS 3” by Stuart Shapiro (https://cse.buffalo.edu/~shapiro/Papers/sneps3intro.pdf) 
+This will explain the different semantic and syntactic types as well as the different inference methods (not written yet).
+“Visually Interacting with a Knowledge Base Using Frames, Logic, and Propositional Graphs” by Daniel R. Schlegel and Stuart C. Shapiro
+This paper gives the best working definitions for the various terms used in SNePS3. 
+“SNePS 3 USER’S MANUAL” by Stuart Shapiro (https://cse.buffalo.edu/sneps/Projects/sneps3manual.pdf)
+Only use this for understanding the user commands. The pseudo-yacc file is defunct in Python_SNePS
+## Section 1: Nodes
 
 A node is a five-tuple, consisting of:
 1. Name
@@ -7,7 +16,7 @@ A node is a five-tuple, consisting of:
 4. Up cableset
 5. Docstring
 
-## Section 2: Relations
+## Section 2: Relations and Caseframes
 
 A relation is a six-tuple, consisting of:
 1. Name
@@ -16,6 +25,8 @@ A relation is a six-tuple, consisting of:
 4. Limit
 5. Path
 6. Docstring
+
+Relations can be thought of as instances of caseframes. The term ``relation'' is thus synonymous with ``wire,'' relation/wire is a ``frame'' or ``cable'' with an individual path, and ``caseframe'' is synonymous with ``cableset.''
 
 ## Section 3: Syntactic Types
 
@@ -30,5 +41,4 @@ A relation is a six-tuple, consisting of:
 
 
 ## Section 6: Slots
-
 
