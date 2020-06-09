@@ -1,6 +1,6 @@
 ## Section I: Nodes
 
-A node is a four-tuple, consisting of:
+A node is a five-tuple, consisting of:
 1. Name
 2. Syntactic type
 3. Down cableset
