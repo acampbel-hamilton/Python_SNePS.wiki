@@ -26,7 +26,7 @@ A relation is a six-tuple, consisting of:
 5. Path
 6. Docstring
 
-Relations can be thought of as instances of caseframes. The term ``relation'' is thus synonymous with ``wire,'' relation/wire is a ``frame'' or ``cable'' with an individual path, and ``caseframe'' is synonymous with ``cableset.''
+Relations can be thought of as instances of caseframes. The term "relation" is thus synonymous with "wire," relation/wire is a "frame" or "cable" with an individual path, and "caseframe" is synonymous with "cableset."
 
 ## Section 3: Syntactic Types
 
@@ -38,7 +38,4 @@ Relations can be thought of as instances of caseframes. The term ``relation'' is
 
 ## Section 5: Paths
 
-
-
 ## Section 6: Slots
-
