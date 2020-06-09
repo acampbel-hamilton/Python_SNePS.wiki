@@ -1,12 +1,16 @@
 ## Section 0: Preliminary Reading
-“A Logic of Arbitrary and Indefinite Objects” by Stuart Shapiro (https://www.aaai.org/Papers/KR/2004/KR04-059.pdf)
-This will outline the logic of SNePS. While we have transformed the grammar to be more like Python, the general concepts are necessary to understand.
-“An Introduction to SNePS 3” by Stuart Shapiro (https://cse.buffalo.edu/~shapiro/Papers/sneps3intro.pdf) 
-This will explain the different semantic and syntactic types as well as the different inference methods (not written yet).
-“Visually Interacting with a Knowledge Base Using Frames, Logic, and Propositional Graphs” by Daniel R. Schlegel and Stuart C. Shapiro
-This paper gives the best working definitions for the various terms used in SNePS3. 
-“SNePS 3 USER’S MANUAL” by Stuart Shapiro (https://cse.buffalo.edu/sneps/Projects/sneps3manual.pdf)
-Only use this for understanding the user commands. The pseudo-yacc file is defunct in Python_SNePS
+1. "A Logic of Arbitrary and Indefinite Objects" by Stuart Shapiro (https://www.aaai.org/Papers/KR/2004/KR04-059.pdf)
+    * This will outline the logic of SNePS. While we have transformed the grammar to be more like Python, the general concepts are necessary to understand.
+
+2. "An Introduction to SNePS 3" by Stuart Shapiro (https://cse.buffalo.edu/~shapiro/Papers/sneps3intro.pdf) 
+    * This will explain the different semantic and syntactic types as well as the different inference methods (not written yet).
+
+3. "Visually Interacting with a Knowledge Base Using Frames, Logic, and Propositional Graphs" by Daniel R. Schlegel and Stuart C. Shapiro
+    * This paper gives the best working definitions for the various terms used in SNePS3. 
+
+4. "SNePS 3 USER’S MANUAL" by Stuart Shapiro (https://cse.buffalo.edu/sneps/Projects/sneps3manual.pdf)
+    * Only use this for understanding the user commands. The pseudo-yacc file is defunct in Python_SNePS
+
 ## Section 1: Nodes
 
 A node is a five-tuple, consisting of:
