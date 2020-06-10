@@ -39,11 +39,12 @@ Cableset (Class that represents a slot):
 3. Docstring
 4. List of paths (references)
 
-Cable (Member of Cableset):
-1. Syntactic type to which cable connects
-2. Adjust (expand, reduce, or none)
-3. Limit
-4. Array of wires
+Cable:\
+1. Cableset to which it belongs
+2. Syntactic type to which cable connects
+3. Adjust (expand, reduce, or none)
+4. Limit
+5. Array of wires
 
 Wire:
 1. Node to which wire connects
