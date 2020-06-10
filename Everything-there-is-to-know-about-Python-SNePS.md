@@ -33,7 +33,6 @@ Caseframe:
 Frame (Instance of Caseframe):
 1. Ordered list of fillers for caseframe's slots
 
-
 Cableset:
 1. Name
 2. Semantic Type
@@ -46,7 +45,7 @@ Cable (Member of Cableset):
 3. Limit
 4. Array of wires
 
-Wire (Constituent of Cable):
+Wire:
 1. Node to which wire connects
 
 ## Section 3: Syntactic Types
