@@ -43,7 +43,7 @@ Caseframe:
 4. List of paths (references)
 
 Frame (Member of Caseframe):
-1. Syntactic type to which cable connects
+1. Syntactic type which frame accepts
 2. Adjust (expand, reduce, or none)
 3. Limit
 
