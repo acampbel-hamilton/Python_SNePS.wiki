@@ -36,7 +36,7 @@ ___
 
 The organization of classes here is, roughly:
 
-Cableset:
+Caseframe:
 1. Name
 2. Semantic Type
 3. Docstring
