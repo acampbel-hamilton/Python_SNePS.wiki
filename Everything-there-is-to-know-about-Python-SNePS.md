@@ -13,12 +13,33 @@
 
 ## Section 1: Nodes
 
-A node is a five-tuple, consisting of:
+## Section 2: Relations and Caseframes
+
+A relation is a six-tuple, consisting of:
 1. Name
-2. Syntactic type
-3. Down cableset
-4. Up cableset
-5. Docstring
+2. Semantic Type
+3. Adjust (expand, reduce, or none)
+4. Limit
+5. Path
+6. Docstring
+
+An arc connects two nodes.
+
+The organization of classes here is, roughly:
+
+Cableset:
+1. Name
+2. Semantic Type
+3. Docstring
+4. List of paths (references)
+
+Cable (Member of Cableset):
+1. Syntactic type to which cable connects
+2. Adjust (expand, reduce, or none)
+3. Limit
+
+Wire (Instance of Cable):
+1. Node to which wire connects
 
 ## Section 2: Relations and Caseframes
 
