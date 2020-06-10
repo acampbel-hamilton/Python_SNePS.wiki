@@ -37,10 +37,10 @@ Cableset (Class that represents a slot):
 1. Name
 2. Semantic Type
 3. Docstring
-4. List of paths (references)
+4. Array of paths (references)
+5. Array of cables
 
 Cable:
-1. Cableset to which it belongs
 2. Syntactic type to which cable connects
 3. Adjust (expand, reduce, or none)
 4. Limit
