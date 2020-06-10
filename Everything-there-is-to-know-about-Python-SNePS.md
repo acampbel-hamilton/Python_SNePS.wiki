@@ -53,7 +53,3 @@ Slot:
 ## Section 5: Semantic Types
 
 ![Semantic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/semantic.svg)
-
-## Section 6: Paths
-
-Paths keep track of both relationships and the cablesets to which they are related
