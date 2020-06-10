@@ -20,6 +20,8 @@ A node is a five-tuple, consisting of:
 4. Up cableset
 5. Docstring
 
+Nodes serve as fillers in frames
+
 ## Section 2: Relations and Caseframes
 
 Caseframe:
@@ -30,7 +32,8 @@ Caseframe:
 
 Frame:
 1. Caseframe to which this corresponds
-2. Array of arrays of nodes to fill slots
+2. Ordered list of fillers
+    * Some slots may have multiple fillers
 
 ## Section 3: Slots
 
