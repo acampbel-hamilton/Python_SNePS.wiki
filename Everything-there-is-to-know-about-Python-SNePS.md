@@ -42,13 +42,13 @@ Caseframe:
 3. Docstring
 4. List of paths (references)
 
-Cable (Member of Cableset):
+Frame (Member of Caseframe):
 1. Syntactic type to which cable connects
 2. Adjust (expand, reduce, or none)
 3. Limit
 
-Wire (Instance of Cable):
-1. Node to which wire connects
+Arc (Instance of Frame):
+1. Node to which arc connects
 
 ## Section 2: Relations and Caseframes
 
