@@ -18,6 +18,7 @@ A node is a tuple, corresponding to a syntactic type, consisting of:
 2. Semantic type
 3. Down cableset (array of frames)
 4. Docstring
+
 and sometime:
 5. Up cablesets
 
