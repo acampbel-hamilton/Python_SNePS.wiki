@@ -20,7 +20,11 @@ A node is a five-tuple, of a class corresponding to a syntactic type, consisting
 4. Up cableset (array of frames)
 5. Docstring
 
-Nodes serve as fillers in frames
+Nodes serve as fillers in frames.
+
+Nodes are typecast to syntactic types. That is all syntactic types are.
+
+![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
 
 ## Section 2: Relations and Caseframes
 
@@ -44,10 +48,6 @@ Slot:
 4. Adjustment rule
 5. Minimum number of fillers
 6. Maximum number of fillers
-
-## Section 4: Syntactic Types
-
-![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
 
 ## Section 5: Semantic Types
 
