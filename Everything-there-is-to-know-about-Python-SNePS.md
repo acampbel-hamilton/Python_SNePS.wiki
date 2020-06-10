@@ -48,6 +48,7 @@ Slot:
 4. Adjustment rule
 5. Minimum number of fillers
 6. Maximum number of fillers
+7. Path
 
 ## Section 5: Semantic Types
 
