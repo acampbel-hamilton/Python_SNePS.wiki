@@ -33,7 +33,7 @@ Caseframe:
 Frame (Instance of Caseframe):
 1. Ordered list of fillers for caseframe's slots
 
-Cableset:
+Cableset (Class that represents a slot):
 1. Name
 2. Semantic Type
 3. Docstring
