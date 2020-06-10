@@ -58,4 +58,6 @@ Wire:
 
 ## Section 5: Paths
 
+Paths keep track of both relationships and the cablesets to which they are related
+
 ## Section 6: Slots
