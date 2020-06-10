@@ -22,7 +22,45 @@ A node is a five-tuple, consisting of:
 
 ## Section 2: Relations and Caseframes
 
-The organization of classes here is, roughly:
+Caseframe:
+1. Name
+2. Semantic Type
+3. Docstring
+4. Ordered list of slots
+
+Frame:
+1. Caseframe to which this corresponds
+2. Array of arrays of nodes to fill slots
+
+## Section 3: Slots
+
+Slot:
+1. Name
+2. Docstring
+3. Semantic Type
+4. Adjust
+5. Limit
+
+## Section 4: Syntactic Types
+
+![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
+
+## Section 5: Semantic Types
+
+![Semantic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/semantic.svg)
+
+## Section 6: Paths
+
+Paths keep track of both relationships and the cablesets to which they are related
+
+
+
+
+
+
+
+
+# This is outdated:
 
 Caseframe:
 1. Name
@@ -47,17 +85,3 @@ Cable:
 
 Wire:
 1. Node to which wire connects
-
-## Section 3: Syntactic Types
-
-![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
-
-## Section 4: Semantic Types
-
-![Semantic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/semantic.svg)
-
-## Section 5: Paths
-
-Paths keep track of both relationships and the cablesets to which they are related
-
-## Section 6: Slots
