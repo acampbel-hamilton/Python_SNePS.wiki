@@ -20,6 +20,7 @@ A node is a tuple, corresponding to a syntactic type, consisting of:
 4. Docstring
 
 and sometime:
+
 5. Up cablesets
 
 Nodes serve as fillers in frames.
