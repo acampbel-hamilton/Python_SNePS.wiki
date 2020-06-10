@@ -13,6 +13,13 @@
 
 ## Section 1: Nodes
 
+A node is a five-tuple, consisting of:
+1. Name
+2. Syntactic type
+3. Down cableset
+4. Up cableset
+5. Docstring
+
 ## Section 2: Relations and Caseframes
 
 A relation is a six-tuple, consisting of:
@@ -24,6 +31,8 @@ A relation is a six-tuple, consisting of:
 6. Docstring
 
 An arc connects two nodes.
+
+___
 
 The organization of classes here is, roughly:
 
