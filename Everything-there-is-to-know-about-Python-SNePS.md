@@ -16,8 +16,8 @@
 A node is a five-tuple, of a class corresponding to a syntactic type, consisting of:
 1. Name
 2. Semantic type
-3. Down cableset
-4. Up cableset
+3. Down cableset (array of frames)
+4. Up cableset (array of frames)
 5. Docstring
 
 Nodes serve as fillers in frames
