@@ -22,45 +22,32 @@ A node is a five-tuple, consisting of:
 
 ## Section 2: Relations and Caseframes
 
-A relation is a six-tuple, consisting of:
-1. Name
-2. Semantic Type
-3. Adjust (expand, reduce, or none)
-4. Limit
-5. Path
-6. Docstring
-
-An arc connects two nodes.
-
-___
-
 The organization of classes here is, roughly:
 
 Caseframe:
 1. Name
 2. Semantic Type
 3. Docstring
-4. List of paths (references)
+4. Ordered list of slots
 
-Frame (Member of Caseframe):
-1. Syntactic type which frame accepts
-2. Adjust (expand, reduce, or none)
-3. Limit
+Frame (Instance of Caseframe):
+1. Ordered list of fillers for caseframe's slots
 
-Arc (Instance of Frame):
-1. Node to which arc connects
 
-## Section 2: Relations and Caseframes
-
-A relation is a six-tuple, consisting of:
+Cableset:
 1. Name
 2. Semantic Type
-3. Adjust (expand, reduce, or none)
-4. Limit
-5. Path
-6. Docstring
+3. Docstring
+4. List of paths (references)
 
-Relations can be thought of as instances of caseframes. The term "relation" is thus synonymous with "wire," relation/wire is a "frame" or "cable" with an individual path, and "caseframe" is synonymous with "cableset."
+Cable (Member of Cableset):
+1. Syntactic type to which cable connects
+2. Adjust (expand, reduce, or none)
+3. Limit
+4. Array of wires
+
+Wire (Constituent of Cable):
+1. Node to which wire connects
 
 ## Section 3: Syntactic Types
 
