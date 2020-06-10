@@ -41,10 +41,10 @@ Cableset (Class that represents a slot):
 5. Array of cables
 
 Cable:
-2. Syntactic type to which cable connects
-3. Adjust (expand, reduce, or none)
-4. Limit
-5. Array of wires
+1. Syntactic type to which cable connects
+2. Adjust (expand, reduce, or none)
+3. Limit
+4. Array of wires
 
 Wire:
 1. Node to which wire connects
