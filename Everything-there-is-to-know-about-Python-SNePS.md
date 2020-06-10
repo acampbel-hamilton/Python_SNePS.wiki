@@ -39,7 +39,7 @@ Cableset (Class that represents a slot):
 3. Docstring
 4. List of paths (references)
 
-Cable:\
+Cable:
 1. Cableset to which it belongs
 2. Syntactic type to which cable connects
 3. Adjust (expand, reduce, or none)
