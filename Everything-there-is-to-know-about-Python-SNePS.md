@@ -37,7 +37,6 @@ Cableset (Class that represents a slot):
 1. Name
 2. Semantic Type
 3. Docstring
-4. Array of paths (references)
 5. Array of cables
 
 Cable:
