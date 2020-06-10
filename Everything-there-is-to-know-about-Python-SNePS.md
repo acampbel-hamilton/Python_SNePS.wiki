@@ -37,9 +37,10 @@ Frame:
 Slot:
 1. Name
 2. Docstring
-3. Semantic Type
-4. Adjust
-5. Limit
+3. Semantic Type for fillers
+4. Adjustment rule
+5. Minimum number of fillers
+6. Maximum number of fillers
 
 ## Section 4: Syntactic Types
 
@@ -52,36 +53,3 @@ Slot:
 ## Section 6: Paths
 
 Paths keep track of both relationships and the cablesets to which they are related
-
-
-
-
-
-
-
-
-# This is outdated:
-
-Caseframe:
-1. Name
-2. Semantic Type
-3. Docstring
-4. Ordered list of slots
-
-Frame (Instance of Caseframe):
-1. Ordered list of fillers for caseframe's slots
-
-Cableset (Class that represents a slot):
-1. Name
-2. Semantic Type
-3. Docstring
-5. Array of cables
-
-Cable:
-1. Syntactic type to which cable connects
-2. Adjust (expand, reduce, or none)
-3. Limit
-4. Array of wires
-
-Wire:
-1. Node to which wire connects
