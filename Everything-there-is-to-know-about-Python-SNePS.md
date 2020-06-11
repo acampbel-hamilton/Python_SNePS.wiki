@@ -29,7 +29,7 @@ Nodes are typecast to syntactic types. That is all syntactic types are.
 
 ![Syntactic Types](https://raw.githubusercontent.com/acampbel-hamilton/Python_SNePS/master/assets/syntactic.svg)
 
-## Section 2: Relations and Caseframes
+## Section 2: Caseframes
 
 Caseframe:
 1. Name
@@ -43,6 +43,8 @@ Frame:
     * Some slots may have multiple fillers
 
 ## Section 3: Slots
+
+Slots are relations.
 
 Slot:
 1. Name
