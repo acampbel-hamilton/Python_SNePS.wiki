@@ -9,7 +9,10 @@
     * This paper gives the best working definitions for the various terms used in SNePS3. 
 
 4. ["SNePS 3 USER’S MANUAL"](https://cse.buffalo.edu/sneps/Projects/sneps3manual.pdf) by Stuart Shapiro
-    * Only use this for understanding the user commands. The pseudo-yacc file is defunct in Python_SNePS
+    * Only use this for understanding the user commands. The pseudo-yacc file is defunct in Python_SNePS.
+
+5. ["Types in SNePS 3"](https://cse.buffalo.edu/~shapiro/Talks/TypesInSneps3.pdf) by Stuart Shapiro
+    * Clearly explains the relationship between caseframes and slots (called relations in the paper)
 
 ## Section 1: Nodes
 
