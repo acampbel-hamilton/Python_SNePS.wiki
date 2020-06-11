@@ -53,10 +53,11 @@ Slot:
 1. Name
 2. Docstring
 3. Semantic Type for fillers
-4. Adjustment rule (reduce to min, unlimited reduce, . . .)
-5. Minimum number of fillers
-6. Maximum number of fillers
-7. Path
+4. Positive adjustment rule (reduce to min, unlimited reduce, none)
+5. Negative adjustment rules (expand to max, unlimited expand, none)
+6. Minimum number of fillers
+7. Maximum number of fillers
+8. Path
 
 ## Section 5: Semantic Types
 
