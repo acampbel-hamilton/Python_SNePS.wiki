@@ -50,7 +50,7 @@ Slot:
 1. Name
 2. Docstring
 3. Semantic Type for fillers
-4. Adjustment rule
+4. Adjustment rule (reduce to min, unlimited reduce, . . .)
 5. Minimum number of fillers
 6. Maximum number of fillers
 7. Path
